@@ -1,11 +1,11 @@
 import type { Votes } from "@/types/votes";
 import styles from "./VoteStats.module.css";
 
-type VoteStatsProps = {
+interface VoteStatsProps {
   votes: Votes;
   totalVotes: number;
   positiveRate: number;
-};
+}
 
 export function VoteStats({ votes, totalVotes, positiveRate }: VoteStatsProps) {
   return (

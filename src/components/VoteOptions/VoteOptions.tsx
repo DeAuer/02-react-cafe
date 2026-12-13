@@ -1,11 +1,11 @@
 import type { VoteType } from "@/types/votes";
 import css from "./VoteOptions.module.css";
 
-type VoteOptionsProps = {
+interface VoteOptionsProps {
   onVote: (handleVote: VoteType) => void;
   onReset: () => void;
   canReset: boolean;
-};
+}
 
 export function VoteOptions({ onVote, onReset, canReset }: VoteOptionsProps) {
   return (
